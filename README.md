@@ -1,5 +1,7 @@
 History Comes Alive:
+
 A personal project exploring modern website design and development through a university History Department redesign.
+
 
 
 Technologies: HTML, CSS, JavaScript
