@@ -12,3 +12,4 @@ Personal portfolio project.
 
 Note-
 GitHub HTML Preview Link (main page): https://htmlpreview.github.io/
+index.html Link in GitHub: https://github.com/ashane-m-1/University-Department-Website-Redesign-History---trial-HTML-ex/blob/main/index.html
